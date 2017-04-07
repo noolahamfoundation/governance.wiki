@@ -31,10 +31,4 @@ This meeting is a skype meeting.  Voting rights are limited to RB members.  Anyo
 1. Action item (Assigned To)
 2. Action item (Assigned To)
 
-## Minutes
-1. Item 1 
-Discussion goes here.
-- (D) Major decision points.
-
-
 
