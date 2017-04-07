@@ -16,7 +16,7 @@ This meeting is a skype meeting.  Voting rights are limited to RB members.  Anyo
 
 ## Agenda
 1. (Previous Meeting) Action Items Review
-2. Review - March Month Reports - Gajani (10 mins)
+2. Review - March Monthly Reports - Gajani (10 mins)
 3. Review - Human Resources Update - Gajani (5 mins)
 4. Review - Fund-raising situation (10 mins)
 5. Decision - Hard drive (s) request from - Digital Preservation Working Group (5 mins)
