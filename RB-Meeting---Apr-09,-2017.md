@@ -19,7 +19,7 @@ This meeting is a skype meeting.  Voting rights are limited to RB members.  Anyo
 2. Decision - Sutharsan continuing as Convener for the next quarter (5 mins)
 3. Review - March Monthly Reports - Gajani (10 mins)
 4. Review - Human Resources Update - Gajani (5 mins)
-5. Update - Storage Facilities at the office (10 mins)
+5. Action Item - Storage Facilities at the office (10 mins)
 6. Review - Fund-raising situation (10 mins)
 7. Decision - Hard drive (s) request from - Digital Preservation Working Group (5 mins)
 8. Decision - Extending English class for Staff - Digital Preservation Working Group / Human Resources (5 mins)
