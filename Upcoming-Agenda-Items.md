@@ -1,8 +1,4 @@
-* Review/Decision - Cataloguing project proposal - (45 mins)
-* Info - INFITT - Call for proposals (5 mins)
 * Action Item - Workflow/Pipeline for Serials archiving (45 mins)
 * Action Item - Workflow/Pipeline for Multimedia archiving via noolahamcollections@gmail.com (45 mins)
-* Review - Communications 2017 Update (15 mins)
 * Review/Decision - Conference proposal (30 mins)
 * Action Item - Getting started with Village documentation (45 mins)
-* Review - Canada scanning workflow & update (10 mins)
