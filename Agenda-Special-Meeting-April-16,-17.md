@@ -1,0 +1,5 @@
+* Review/Decision - Cataloguing project proposal - (45 mins)
+* Info - INFITT - Call for proposals (5 mins)
+* Review - Communications 2017 Update (15 mins)
+* Review - Canada scanning workflow & update (10 mins)
+* Discussion - Feedback and Inputs on Multi Media Archiving (15 mins)
