@@ -20,5 +20,6 @@ This meeting is a skype meeting.  Voting rights are limited to RB members.  Anyo
 * April 2017 - Program Report Review - Gajani - 15 mins
 * April 2017 - Financial Report Review - Gajani - 10 mins
 * Resource Mobilization Update - Gopi - 15 mins
-* Human Resources Sub Committe Update - Seran - 25 mins
-* Tamil Wikipedia - Noolaham Foundation Crafts and Trades Project Update - 5 mins - Natkeeran
+* Human Resources Sub Committe Update - Seran - 20 mins
+* Project Update - Tamil Wikipedia - Noolaham Foundation Crafts and Trades - Natkeeran - 5 mins
+* Project Update - Encyclopedia of Sri Lankan Tamil Periodicals - Mayooranthan - 5 mins
