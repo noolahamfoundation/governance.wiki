@@ -29,7 +29,26 @@ This meeting is a skype meeting.  Voting rights are limited to RB members.  Anyo
 
 
 ## Action Items
-1. Action item (Assigned To)
-2. Action item (Assigned To)
+* Have to revise meeting minutes for last two meetings - Gajani
+* கிழக்கு மாகாண ஆவணப்படுத்தல் தொடர்பான இற்றை – கஜானி/Sivakumar
+* As of now, get information about the latest documents from Register General - Seran/Gajani
+* Move the process to get additional membership to the Board! - RB
+* Recognize Senthilkumaran for his contribution, as a volunteer. - RB
+* One page summary of how we are going to move forward with respect to the NF legal and organizational framework - Ramanaish
+* Prepare the questions for Senthilkumaran - RB
+* As RB is acting as the Executive Body, Convert RB decisions related to strategy, human resources and projects into resolutions,, and into into a format for submission to Senthilkumaran - RB
+* Ensure filing Annual Returns for upto 2015 - Seran/Gajani
+* List of members of the Noolaham Foundation General body - RB
+* Hire East and Malaiyaham staff - Gajani
+* Recognize Lunugala Sri
+* Setup storage facility, mouse elimination - Praba/Gopi
+* Add surge protector - Vakees
+* Separate the backup and working hard drives - Vakees
+* Don’t plugin in the backup hard drives all the time - Vakees
+* Send hard drives - Gopi
+* Review the Preservation workflow - Gopi
+* Extend for month, Feedback with respect to the class - Vakees
+* Consider other type of training as well - Vakees
+
 
 
