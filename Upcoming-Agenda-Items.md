@@ -1,6 +1,8 @@
+* Submitting annual returns - Seran/Gajani - 20 mins
+* Catching up on Minutes and Monthly Reports - Gajani - 20 mins
 * Human Resources Sub-Committee Recommendations review - Seran/Mayooranthan - 45 mins
-* Annual Reports - All hands on deck (Communication Priority) - All - 30 mins
 * Project Update - Eastern University, training of staff person for Eastern University scanning - Gajani -15 mins
+* Annual Reports - All hands on deck (Communication Priority) - All - 30 mins
 * Workflow/Pipeline for Serials archiving - Gopi - (45 mins)
 * Workflow/Pipeline for Multimedia archiving via noolahamcollections@gmail.com - Natkeeran - (45 mins)
 * Digital Preservation/Multimedia - Opportunities with Batch processing - Natkeera - (30 mins)
@@ -15,3 +17,6 @@
 * Project Update/Review - Oral History - Gopi - 15 mins
 * Project Update/Review - Dictionary of Sri Lankan Tamil Speakers Biography - Gopi - 15 mins
 * APB 2017 Update - Natkeeran - 30 mins
+* TOR for Muthavai - Ramanaish - 30 mins
+
+
