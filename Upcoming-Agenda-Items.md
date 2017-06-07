@@ -4,7 +4,7 @@
 * Workflow/Pipeline for Multimedia archiving via noolahamcollections@gmail.com (45 mins)
 * Digital Preservation/Multimedia - Opportunities with Batch processing - (30 mins)
 * ~~Review/Decision - Conference proposal/தமிழ் ஆவண மாநாடு 2017 (25 நிமிடம்)~~
-* Getting started with Village documentation (45 mins)
+* ~~Getting started with Village documentation (45 mins)~~
 * Getting started with Upcountry Archive (45 mins)
 * Getting started with Women Archive (45 mins)
 * Getting started with Muslim Archive (45 mins)
