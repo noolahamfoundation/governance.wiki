@@ -18,7 +18,7 @@
 * Project Update/Review - Dictionary of Sri Lankan Tamil Speakers Biography - Gopi - 15 mins
 * APB 2017 Update - Natkeeran - 30 mins
 * TOR for Muthavai - Ramanaish - 30 mins
-* Project Update - Journal - Srikanthalakshm - 15 mins
+* Project Update - Journal - Srikanthalakshmi - 15 mins
 * Project Update - EAP proposal - Gopi - 15 mins
 
 
