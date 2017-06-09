@@ -14,6 +14,8 @@ This meeting is a skype meeting.  Voting rights are limited to RB members.  Anyo
 * திரு
 * கோபி
 * பத்மாநபஐயர்
+* சஞ்சயன்
+* சசீவன்
 
 ### Apologies
 
