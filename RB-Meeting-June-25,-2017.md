@@ -23,9 +23,9 @@ This meeting is a skype meeting.  Voting rights are limited to RB members.  Anyo
 * பவாகரன்
 
 ## Confirmation of Minutes
-* Previous meeting Minutes:
-* Moved: 
-* Seconded: 
+* Previous meeting Minutes: https://github.com/noolahamfoundation/governance/wiki/RB-Meeting-May-21,-2017
+* Moved: கோபி
+* Seconded: மயூரநாதன்
 
 ## Agenda
 * Submitting annual returns - Seran/Gajani - 10 mins
