@@ -1,9 +1,10 @@
 **AGENDA ITEMS**
-* 1. 1. Updates about minutes of meetings in pending 5 Mins
-* 1. 1. Catching up on Minutes and Monthly Reports - Gajani - 5 mins
-* 1. 1. Project Update - Journal - Srikanthalakshmi - 15 mins
-* 1. 1. Project Update - Eastern University, training of staff person for Eastern University scanning - Gajani -15 mins
-* 1. 1. Project Update - Village documentation 15 Mins
-* 1. 1. Project Update - EAP proposal - Gopi - 10 mins
-* 1. 1. Updates about Muslim Archive/Women Archive/ Up Country Archive - 20 Mins
-* 1. 1. Updates about HR Sub Committee 10 Mins
+* Last meeting minutes and pending minutes update -  5 Mins
+* Project Update - Eastern University, training of staff person for Eastern University scanning - Gajani -10 mins
+* Project Update - Village documentation - Natkeeran -  10 Mins
+* Project Update - Trades and Crafts - 10 minutes
+* Project Update - EAP proposal - Gopi - 10 mins
+* Program Update - Noolaham Digital Library Document Types - Srikanthalakshmi - 10 mins
+* Program Update - Muslim Archive/Women Archive/ Up Country Archive - 15 Mins
+* Resource Mobilization and fund raising update - 15 Mins
+* Updates about HR Sub Committee - Seran - 10 Mins
