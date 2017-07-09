@@ -1,4 +1,27 @@
-**AGENDA ITEMS**
+## Time/Place
+This meeting is a skype meeting.  Voting rights are limited to RB members.  Anyone can request to participate as observers.  
+* Time: 5:30 pm (Sri Lanka)
+* Skype: Please send your skype info to noolahamfoundation@gmail.com
+
+## Attendees
+* சிறீகாந்தலட்சுமி
+* மயூரநாதன்
+* சுதர்சன் :star2: (Convener)
+* நற்கீரன் :star: (Minute Taker)
+* திரு
+* கோபி
+* பத்மாநபஐயர்
+* சஞ்சயன்
+
+### Apologies
+* சிவகுமார்
+
+### Absences 
+* பவாகரன்
+* சசீவன்
+* சேரன்
+
+## AGENDA ITEMS
 * Last meeting minutes and pending minutes update -  5 Mins
 * Project Update - Eastern University, training of staff person for Eastern University scanning - Gajani -10 mins
 * Project Update - Village documentation - Natkeeran -  10 Mins
