@@ -1,11 +1,10 @@
-Agenda
+**Agenda**
 
-* Last meeting minutes and pending minutes update - 10 Mins
-* Project Update - Eastern University, training of staff person for Eastern University scanning - Gajani -10 mins
-* Project Update - Village documentation - Natkeeran - 10 Mins
-* Project Update - Trades and Crafts - 10 minutes
-* Project Update - EAP proposal - Gopi - 10 mins
-* Program Update - Noolaham Digital Library Document Types - Srikanthalakshmi - 10 mins
-* Program Update - Muslim Archive/Women Archive/ Up Country Archive - 15 Mins
-* Resource Mobilization and fund raising update - 15 Mins
-* Updates about HR Sub Committee - Seran - 10 Mins
+* கடந்த கூட்ட அறிக்கை - 5 நிமிடம்
+* கிடப்பில் இருக்கும் கூட்டங்களின் அறிக்கை - 5 நிமிடம்
+* மாதாந்த அறிக்கை -10 நிமிடம்
+* மலையகம் தொழிற்கலை பற்றிய நிகழ்வின் இற்றைப்படுத்தல் 10 நிமிடம்
+* புதிய ஊழியர்கள் நியமனம் பற்றிய இற்றைப்படுத்தல் 10 நிமிடம்
+* ஆண்டுக்கான நிதி திரட்டலும் தேவைப்படும் நிதி பற்றியதுமான இற்றைப்படுத்தல் 15 நிமிடம்
+* பல்லூடக ஆவணப்படுத்தல் 10 நிமிடம்
+* கனடாவில் நடைபெறும் வருடல்கள் பற்றிய இற்றைப்படுத்தல் 10 நிமிடம்
