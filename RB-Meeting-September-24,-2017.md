@@ -9,8 +9,8 @@
 
 ## Confirmation of Minutes
 * Previous meeting Minutes: 
-* Moved: கோபி
-* Seconded: மயூரநாதன்
+* Moved: 
+* Seconded: 
 
 ## Agenda
 * விடுபட்ட சந்திப்புக் குறிப்புகள் - கஜானி - 5 நிமிடங்கள்
