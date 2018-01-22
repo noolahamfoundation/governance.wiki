@@ -11,7 +11,7 @@ https://docs.google.com/document/d/1uowdOoPsd99odo7TJ74-I0tGAzm09Dr7PGS2tuIS7i4/
 ## Attendees
 * PathmanabaIyer
 * Sutharsan
-* Kopi :star: 
+* Kopi (Note Taker) 
 * Natkeeran
 * Sivakumar (second hour)
 * Thiru (first hour)
