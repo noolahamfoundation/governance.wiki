@@ -3,7 +3,7 @@
 * Where: Skype
 
 ## Previous Meeting Minute
-https://docs.google.com/document/d/1uowdOoPsd99odo7TJ74-I0tGAzm09Dr7PGS2tuIS7i4/edit
+* Link: https://docs.google.com/document/d/1uowdOoPsd99odo7TJ74-I0tGAzm09Dr7PGS2tuIS7i4/edit
 * Proposed by:
 * Second by:
 * Minute Taken by: 
