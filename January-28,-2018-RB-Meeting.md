@@ -22,7 +22,11 @@
 * Dec 17, 2017 RB Meeting Minutes - Natkeeran
 * Jan 20, 2018 RB Meeting Minutes - Kopi
 * Board Papers - Ramanaish/All
-
+* Gopi to discuss with Bavaharan his role in RB (Wed - Jan 24, 2018)
+* Preparation of Consent Letter by all RB members to join the governance Board!
+* Follow up with regards to annual returns - Seran
+* Board 1 letter final version - Ramanaish (Thursday - Jan 25, 2018)
+* Mailing of letters to the current signees
 ## Agenda
 * சென்ற கூட்ட அறிக்கை
 * ஊழியர் பற்றிய இற்றையும், மாதாந்த அறிக்கை பற்றிய உரையாடலும்
