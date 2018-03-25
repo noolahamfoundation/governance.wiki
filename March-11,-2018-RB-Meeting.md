@@ -48,3 +48,15 @@
 * 2016 Auditing Report
 * 2017 Auditing Repor
 * பிற
+
+## Minutes
+* 3 Minutes outstandings (Nat and Kopi)
+* Human Resources
+    * Digital Preservation Office and Financial Administration Officer are being hired with higher capacity
+    * Two people have been interviewed
+    * More than 15 candidates resumes have come in for COO position, Seran to short list
+    * Srikanthaluxmy & Seran to conduct interview for COO position
+* Research
+    * SLAA National Conferences
+    * Acdemic Librarians Group
+    * University Librarians Association - co author
