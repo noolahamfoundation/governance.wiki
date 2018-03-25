@@ -9,8 +9,22 @@
 * Minute Taken by: 
 
 ## Attendees
+* Mayooranthan (Convener)
+* Srikanthaluxmy
+* Seran
+* Kopi
+* Natkeeran 
+* PathmanabaIyer
+* Sivakumar
+
 ### Apologies
 ### Absent 
+* Sutharsan
+* Shaseevan
+* Thiru
+* Sanjajan
+* Sivakumar (technical issues)
+
 
 ## Previous Action Items
 * Email response procedure - Gajani/Natkeeran (Everyday response)
