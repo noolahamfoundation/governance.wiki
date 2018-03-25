@@ -50,6 +50,7 @@
 * பிற
 
 ## Minutes
+* 2018 Budget Approved
 * 3 Minutes outstandings (Nat and Kopi)
 * Human Resources
     * Digital Preservation Office and Financial Administration Officer are being hired with higher capacity
