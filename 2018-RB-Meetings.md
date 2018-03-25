@@ -1,7 +1,7 @@
 * [January 21, 2018 RB Meeting](January-21,-2018-RB-Meeting)
 * [January 29, 2018 RB Meeting](January-29,-2018-RB-Meeting)
 * [February 11, 2018 RB Meeting](February-11,-2018-RB-Meeting)
-* [February 25, 2018 RB Meeting](February-25,-2018-RB-Meeting)
+* ~~[February 25, 2018 RB Meeting](February-25,-2018-RB-Meeting)~~ - Cancelled due to lack of quorum.  
 * [March 11, 2018 RB Meeting](March-11,-2018-RB-Meeting)
 * [March 25, 2018 RB Meeting](March-25,-2018-RB-Meeting)
 * [April 08, 2018 RB Meeting](April-08,-2018-RB-Meeting)
