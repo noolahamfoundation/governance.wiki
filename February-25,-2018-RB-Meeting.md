@@ -1,3 +1,5 @@
+* This meeting got cancelled due to lack of quorum.
+ 
 ## Time/Place
 * Date/Time: Sunday, Feb 25, 2018 - 5:30 -7:00 pm (Sri Lankan time)
 * Where: Skype
