@@ -2,11 +2,11 @@
 * Date/Time: Sunday, April 22, 2018 - 5:30 -7:00 pm (Sri Lankan time)
 * Where: Skype
 
-## Previous Meeting Minute ()
+## Previous Meeting Minute 
 * Link: 
-* Proposed by: Pathamanaba Iyer
-* Second by: Gopi
-* Minute Taken by: Natkeeran
+* Proposed by: 
+* Second by: 
+* Minute Taken by: 
 
 ## Attendees
 ### Apologies
