@@ -3,7 +3,7 @@
 * Where: Skype
 
 ## Previous Meeting Minute 
-* Link: 
+* Link: https://docs.google.com/document/d/1UCYkbwzOZIDmQNw9Yh6YDAP5hVglvbK16rWh816-ii4/edit# (April 22, 2018) 
 * Proposed by: 
 * Second by: 
 * Minute Taken by: 
@@ -17,12 +17,11 @@
 * Jan 20, 2018 RB Meeting Minutes - Gopi
 * Feb 11, 2018 RB Meeting Minutes - Mayooranathan
 * March 11, 2018 RB Meeting Minutes - Natkeeran
-* April 22, 2018 RB Meeting Minutes - Sivakumar
 * May 13, 2018 RB Meeting Minutes -
  
 ## Agenda
 * சென்ற கூட்ட அறிக்கை
-* புதிய த. செ. அ அறிமுகம்
+* புதிய த. தி. அ அறிமுகம்
 * மாதாந்த அறிக்கை பற்றிய உரையாடல்
 * ஊழியர் பற்றிய இற்றை 
 * நூலக நிறுவன மீள் கட்டமைப்பு தொடர்பான விடயங்கள்
