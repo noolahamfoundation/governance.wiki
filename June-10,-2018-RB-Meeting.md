@@ -3,7 +3,9 @@
 * Where: Skype
 
 ## Previous Meeting Minute 
-* Link: https://docs.google.com/document/d/1UCYkbwzOZIDmQNw9Yh6YDAP5hVglvbK16rWh816-ii4/edit# (April 22, 2018) 
+* Link: 
+https://docs.google.com/document/d/18Sh5drJeLalfTJpu8DHuqBNzX-vqBABDPC6xxh2eVSo/edit (பெப். 11, 2018
+https://docs.google.com/document/d/1UCYkbwzOZIDmQNw9Yh6YDAP5hVglvbK16rWh816-ii4/edit# (ஏப். 22, 2018) 
 * Proposed by: 
 * Second by: 
 * Minute Taken by: 
