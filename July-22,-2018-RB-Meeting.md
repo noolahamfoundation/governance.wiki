@@ -20,3 +20,5 @@
 * உபகரண, தளபாடத் தேவைகள் பற்றிய உரையாடல்
 * நூலக நிறுவன மீள் கட்டமைப்பு தொடர்பான விடயங்கள்
 * அரியாலை ஆவணப்படுத்தல்
+##Note:
+Sivakumar, Gopi and Natkeeran  attended this meeting. No major decision taken.
