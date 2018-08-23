@@ -2,7 +2,7 @@
 * Date/Time: Sunday, August 12, 2018 - 5:30 -7:00 pm (Sri Lankan time)
 * Where: Skype
 ## Previous Meeting Minute
-* Link:
+* Link:https://docs.google.com/document/d/1V4nM8eJLV6fMxNxmJaETKeiXxazIwSmvxUrCeCEKKwQ/edit
 * Proposed by:
 * Second by:
 * Minute Taken by:
