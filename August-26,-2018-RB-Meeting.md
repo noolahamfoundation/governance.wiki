@@ -22,5 +22,4 @@
 * ஏனையவை
 
 ## Operations
-* மாதாந்த அறிக்கை பற்றிய உரையாடல்  - 
-* 
+* மாதாந்த அறிக்கை பற்றிய உரையாடல்  - https://drive.google.com/drive/folders/1U99TMC-W1UpXS_KxE98h1ZwB83_QUT4e
