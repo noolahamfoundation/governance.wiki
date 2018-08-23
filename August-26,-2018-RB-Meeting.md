@@ -2,8 +2,8 @@
 * Date/Time: Sunday, August 26, 2018 - 5:30 -7:00 pm (Sri Lankan time)
 * Where: Skype
 ## Previous Meeting Minute
-* Link:
-* Proposed by:
+* Link:https://docs.google.com/document/d/1V4nM8eJLV6fMxNxmJaETKeiXxazIwSmvxUrCeCEKKwQ/edit
+* Proposed by:Natkeeran
 * Second by:
 * Minute Taken by:
 ## Attendees
