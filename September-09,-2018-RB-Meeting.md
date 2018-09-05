@@ -1,8 +1,10 @@
-Time/Place
-* Date/Time: Sunday, August 26, 2018 - 5:30 -7:00 pm (Sri Lankan time)
+## Time/Place
+* Date/Time: Sunday, September 09, 2018 - 5:30 -7:00 pm (Sri Lankan time)
 * Where: Skype
 ## Previous Meeting Minute
-* Link:https://docs.google.com/document/d/1V4nM8eJLV6fMxNxmJaETKeiXxazIwSmvxUrCeCEKKwQ/edit
+* The previous RB meeting scheduled to be held on 26.08.2018 was postponed due to lack of quorum.
+* Minutes of the RB meeting held on 12.08.2018.
+Link:https://docs.google.com/document/d/1V4nM8eJLV6fMxNxmJaETKeiXxazIwSmvxUrCeCEKKwQ/edit
 * Proposed by:Natkeeran
 * Second by:
 * Minute Taken by:
