@@ -19,7 +19,7 @@ Link:https://docs.google.com/document/d/1V4nM8eJLV6fMxNxmJaETKeiXxazIwSmvxUrCeCE
 * மாதாந்த அறிக்கை பற்றிய உரையாடல்
 * ஊழியர் பற்றிய இற்றை
 * staff scale revisions
-*Audio and ebook creation project 
+* Audio and ebook creation project 
 * நூலக நிறுவன மீள் கட்டமைப்பு தொடர்பான விடயங்கள்
 * அரியாலை ஆவணப்படுத்தல்
 * ஏனையவை
