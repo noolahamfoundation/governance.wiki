@@ -20,6 +20,8 @@ Link:
 * Audio and ebook creation project 
 * நூலக நிறுவன மீள் கட்டமைப்பு தொடர்பான விடயங்கள்
 * அரியாலை ஆவணப்படுத்தல்
+* Financial assistance to staff for learning
+* Request from Mr Harichandran for attaching second intern with NF
 * ஏனையவை
 
 ## Operations
