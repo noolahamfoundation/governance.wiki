@@ -2,9 +2,8 @@
 * Date/Time: Sunday, November 11, 2018 - 5:30 -7:00 pm (Sri Lankan time)
 * Where: Skype
 ## Previous Meeting Minute
-* Minutes of the RB meeting held on 23.09.2018.
-Link:
-* Proposed :
+* Minutes of the RB meeting held on 14.10.2018.
+Link:https://docs.google.com/document/d/1spn8OXjPXg95zpTyBkCyUke7TN4YUe08aAlXplSd4WY/edit Proposed :
 * Second by:
 * Minute Taken by:
 ## Attendees
