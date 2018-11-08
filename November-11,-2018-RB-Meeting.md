@@ -24,4 +24,4 @@ Link:https://docs.google.com/document/d/1spn8OXjPXg95zpTyBkCyUke7TN4YUe08aAlXplS
 * ஏனையவை
 
 ## Operations
-* மாதாந்த அறிக்கை பற்றிய உரையாடல்  - 
+* மாதாந்த அறிக்கை பற்றிய உரையாடல்  - https://docs.google.com/document/d/1v0avCgc9geKSIt6RnGQwXaFWnjdqtg_3uUCzK_c4T9M/edit
