@@ -3,7 +3,8 @@
 * Where: Skype
 ## Previous Meeting Minute
 * Minutes of the RB meeting held on 14.10.2018.
-Link:https://docs.google.com/document/d/1spn8OXjPXg95zpTyBkCyUke7TN4YUe08aAlXplSd4WY/edit Proposed :
+Link:https://docs.google.com/document/d/1spn8OXjPXg95zpTyBkCyUke7TN4YUe08aAlXplSd4WY/edit 
+* Proposed :
 * Second by:
 * Minute Taken by:
 ## Attendees
