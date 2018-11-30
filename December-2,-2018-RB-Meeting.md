@@ -17,9 +17,12 @@
 * மாதாந்த அறிக்கை பற்றிய உரையாடல்
 * ஊழியர் பற்றிய இற்றை
 * Annual Budget planning 2019
-* நூலக நிறுவன மீள் கட்டமைப்பு தொடர்பான விடயங்கள்
 * அரியாலை ஆவணப்படுத்தல்
-* Financial assistance to staff 
+* Eastern Digitization Unit
+* Additional resource allocation for East and Upcountry
+* Practice of religious observances in official Noolaham events  
+* Palm-Leaf Digitization in Toronto
+* Sheet-feed scanning process & issues
 * ஏனையவை
 
 ## Operations
